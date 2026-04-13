@@ -1,0 +1,4 @@
+out/
+.vs/
+CMakeCache.txt
+CMakeFiles/
